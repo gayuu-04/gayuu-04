@@ -1,16 +1,20 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**gayuu-04/gayuu-04** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Gayathri Sivakumar 👋
 
-Here are some ideas to get you started:
+**Aspiring NLP Engineer | Python • PyTorch • Transformers • LLMs & RAG**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[![Portfolio](https://img.shields.io/badge/Portfolio-0B0F19?style=for-the-badge&logo=vercel&logoColor=38BDF8)](https://gayuu-04.github.io)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gs2964625@gmail.com)
+
+</div>
+
+---
+
+### About Me
+
+I'm an aspiring **NLP Engineer** focused on turning unstructured text into practical, reliable AI systems. I work with transformer models, retrieval-augmented generation (RAG), and modern Python ML pipelines.
+
+- 🔭 **Currently building:** Applied LLM & RAG projects
+- 🌱 **Currently exploring:** Fine
+-
