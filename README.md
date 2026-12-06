@@ -38,9 +38,3 @@ I'm an aspiring **NLP Engineer** focused on turning unstructured text into pract
 
 ---
 
-### GitHub Snapshot
-
-<div align="center">
-  <img height="155" src="https://github-readme-stats.vercel.app/api?username=gayuu-04&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0B0F19" alt="GitHub Stats" />
-  <img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gayuu-04&layout=compact&theme=tokyonight&hide_border=true&bg_color=0B0F19" alt="Top Languages" />
-</div>
